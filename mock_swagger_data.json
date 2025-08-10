@@ -1,0 +1,29 @@
+{
+    "demo-service": {
+      "paths": {
+        "/example": {
+          "GET": {
+            "summary": "Get example data",
+            "description": "Returns a sample response for demo purposes."
+          }
+        },
+        "/users": {
+          "POST": {
+            "summary": "Create a user",
+            "description": "Adds a new user to the demo service."
+          }
+        }
+      }
+    },
+    "analytics-service": {
+      "paths": {
+        "/metrics": {
+          "GET": {
+            "summary": "Fetch metrics",
+            "description": "Retrieves demo analytics metrics."
+          }
+        }
+      }
+    }
+  }
+  
